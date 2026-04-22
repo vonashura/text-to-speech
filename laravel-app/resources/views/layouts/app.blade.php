@@ -7,6 +7,10 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>{{ $title ?? config('app.name', 'TTS Live') }} — TTS Live</title>
 
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="shortcut icon" href="/favicon.png">
+
     <!-- Inter + Material Symbols -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
@@ -69,10 +73,8 @@
 
             <!-- Brand -->
             <div class="flex items-center gap-3 px-4 py-5" style="border-bottom:1px solid var(--border);">
-                <div class="flex-shrink-0 w-10 h-10 rounded-xl flex items-center justify-center"
-                    style="background:linear-gradient(135deg,var(--primary),#a855f7); box-shadow:0 4px 16px var(--primary-g);">
-                    <span class="ms text-white" style="font-size:22px;">spatial_audio_off</span>
-                </div>
+                <img src="/favicon.png" alt="TTS Live" class="flex-shrink-0 w-10 h-10 rounded-xl"
+                    style="object-fit:cover;">
                 <span class="font-black text-lg sidebar-label"
                     style="background:linear-gradient(135deg,#e2d9ff,var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent;">
                     TTS Live

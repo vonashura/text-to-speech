@@ -6,6 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>TTS Live — Text-to-Speech para Streamers</title>
 
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="shortcut icon" href="/favicon.png">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
         rel="stylesheet">
@@ -72,22 +76,6 @@
             align-items: center;
             gap: 10px;
             text-decoration: none;
-        }
-
-        .nav-logo {
-            width: 38px;
-            height: 38px;
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: linear-gradient(135deg, var(--primary), #a855f7);
-            box-shadow: 0 4px 16px rgba(124, 58, 237, 0.4);
-        }
-
-        .nav-logo .ms {
-            font-size: 20px;
-            color: white;
         }
 
         .nav-brand-name {
@@ -301,7 +289,7 @@
 
         /* ── PLANS PREVIEW ── */
         .plans-section {
-            padding: 60px 24px 80px;
+            padding: 80px 24px 100px;
             text-align: center;
             border-top: 1px solid var(--border);
         }
@@ -317,7 +305,7 @@
 
         .plans-section>p {
             color: var(--muted);
-            margin-bottom: 40px;
+            margin-bottom: 48px;
         }
 
         .plans-mini {
@@ -363,14 +351,14 @@
         .plan-mini .period {
             font-size: 13px;
             color: var(--muted);
-            margin-bottom: 16px;
+            margin-bottom: 20px;
         }
 
         .plan-mini ul {
             list-style: none;
             display: flex;
             flex-direction: column;
-            gap: 8px;
+            gap: 10px;
         }
 
         .plan-mini li {
@@ -389,10 +377,15 @@
         /* ── FOOTER ── */
         footer {
             border-top: 1px solid var(--border);
-            padding: 24px;
+            padding: 48px 24px;
             text-align: center;
             font-size: 13px;
             color: var(--muted);
+            margin-top: 0;
+        }
+
+        footer p {
+            opacity: 0.7;
         }
     </style>
 </head>
@@ -402,7 +395,7 @@
     <!-- NAV -->
     <nav>
         <a href="{{ route('home') }}" class="nav-brand">
-            <div class="nav-logo"><span class="ms">spatial_audio_off</span></div>
+            <img src="/favicon.png" alt="TTS Live" style="width:38px;height:38px;border-radius:10px;object-fit:cover;">
             <span class="nav-brand-name">TTS Live</span>
         </a>
         <div class="nav-links">
@@ -467,19 +460,21 @@
         <h2>Planes sencillos</h2>
         <p>Sin sorpresas. Cancela cuando quieras.</p>
         <div class="plans-mini">
+            <!-- Free -->
             <div class="plan-mini">
                 <h3>Free</h3>
                 <div class="price">0€</div>
                 <div class="period">para siempre</div>
                 <ul>
                     <li><span class="ms">check_circle</span> 50 mensajes TTS/día</li>
+                    <li><span class="ms">check_circle</span> Twitch + TikTok</li>
                     <li><
-                       span class="ms">check_circle</span> Twitch + TikTok</li>
-                    <li><span class="ms">check_circle</span> Overlay OBS</li>
+          s             pan class="ms">check_circle</span> Overlay OBS</li>
                 </ul>
+            </div>
 
-                   
-                                </div>
+                                       
+            <!-- Pro -->
             <div class="plan-mini plan-mini--pro">
                 <div style="display:flex;align-items:center;gap:6px;margin-bottom:6px;">
                     <h3 style="margin:0;">Pro</h3>
@@ -496,7 +491,7 @@
                 </ul>
             </div>
         </div>
-        <a href="{{ route('register') }}" class="btn-primary" style="display:inline-flex;margin-top:32px;padding:12px 28px;font-size:14px;">
+        <a href="{{ route('register') }}" class="btn-primary" style="display:inline-flex;margin-top:40px;padding:12px 28px;font-size:14px;">
             <span class="ms">person_add</span> Crear cuenta gratis
         </a>
     </s
