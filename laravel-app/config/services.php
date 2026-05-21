@@ -34,6 +34,8 @@ return [
         // Se utiliza la librería tiktok-live-connector (Node.js) como proxy,
         // que llama a nuestro endpoint interno para despachar el job TTS.
         'internal_secret' => env('TIKTOK_INTERNAL_SECRET', ''),
+        // URL del worker Python/Node que hace de proxy del chat de TikTok Live
+        'worker_url' => env('TIKTOK_WORKER_URL', 'http://localhost:9000'),
     ],
 
 ];

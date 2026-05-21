@@ -43,6 +43,20 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Test Mode (Sin APIs externas)
+    |--------------------------------------------------------------------------
+    |
+    | Cuando está en true, el sistema no llama a la API de Google TTS
+    | ni conecta a los servidores de Twitch o TikTok.
+    | Los mensajes son procesados y logueados internamente.
+    |
+    | Activa con: TEST_MODE=true en .env
+    |
+    */
+    'test_mode' => (bool) env('TEST_MODE', false),
+
+    /*
+    |--------------------------------------------------------------------------
     | Application URL
     |--------------------------------------------------------------------------
     |

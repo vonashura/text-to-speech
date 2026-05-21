@@ -30,6 +30,11 @@ class StreamSettings extends Model
         'overlay_token',
         'daily_message_count',
         'last_message_date',
+        // ── Guard columns (añadidas en migración 2026_04_27) ───────────────────
+        'tts_max_message_length',
+        'tts_user_cooldown_seconds',
+        'tts_global_rate_limit',
+        'tts_allowed_roles',
     ];
 
     protected function casts(): array
@@ -38,6 +43,7 @@ class StreamSettings extends Model
             'is_active' => 'boolean',
             'tts_volume' => 'decimal:2',
             'last_message_date' => 'date',
+            'tts_allowed_roles' => 'array',   // JSON → PHP array automático
         ];
     }
 
